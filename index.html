@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noor Hisn — Authentic Masnoon Duas</title>
+    <meta
+      name="description"
+      content="An offline-first Masnoon Duas and Hisnul Muslim sanctuary with authentic Arabic, Nastaliq Urdu, and Gujarati-script translations."
+    />
+    <meta name="theme-color" content="#FAF8F5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B1311" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-title" content="Noor Hisn" />
+    <meta property="og:title" content="Noor Hisn — Authentic Masnoon Duas" />
+    <meta
+      property="og:description"
+      content="Authentic Qur'anic and Hisnul Muslim Duas with Arabic diacritics, Nastaliq Urdu, and Gujarati-script translations."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='none'%3E%3Crect width='36' height='36' rx='9' fill='%23064E3B'/%3E%3Cpath d='M7.5 30V17.2C7.5 11.4 13.1 7.6 18 4.8C22.9 7.6 28.5 11.4 28.5 17.2V30' stroke='%23C5A059' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20.9 22.8C19.9 23.3 18.8 23.5 17.6 23.3C15.1 22.9 13.3 20.6 13.7 18.1C14 16.2 15.4 14.8 17.2 14.4C16.2 15.4 15.8 16.8 16 18.3C16.4 20.6 18.5 22.3 20.9 22.8Z' fill='%23FAF8F5'/%3E%3Cpath d='M21.4 14.4L21.9 15.7L23.2 16.2L21.9 16.7L21.4 18L20.9 16.7L19.6 16.2L20.9 15.7L21.4 14.4Z' fill='%23C5A059'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('noor-hisn-theme');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAF8F5] text-[#1C211E] dark:bg-[#0B1311] dark:text-[#F2EFE9] antialiased selection:bg-[#064E3B]/15 selection:text-[#064E3B] dark:selection:bg-[#D4AF37]/25 dark:selection:text-[#F6E2A5]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

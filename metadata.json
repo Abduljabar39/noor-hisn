@@ -1,0 +1,6 @@
+{
+  "name": "Noor Hisn",
+  "description": "An offline-first Masnoon Duas and Hisnul Muslim sanctuary with authentic Arabic, Nastaliq Urdu, and Gujarati-script translations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
